@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.homemanager.app",
+  "appName": "HOME MANAGEMENT SYSTEM",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
